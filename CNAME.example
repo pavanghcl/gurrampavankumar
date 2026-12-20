@@ -1,0 +1,16 @@
+# Optional custom domain configuration for GitHub Pages.
+# 1. Rename this file to CNAME (no extension) and put ONLY your domain on the first active line, e.g.:
+#    gurrampavankumargoud.in
+# 2. At your DNS registrar, configure GitHub Pages records (per docs.github.com):
+#    - Apex domain A records:
+#        185.199.108.153
+#        185.199.109.153
+#        185.199.110.153
+#        185.199.111.153
+#    - Apex domain AAAA records (optional IPv6):
+#        2606:50c0:8000::153
+#        2606:50c0:8001::153
+#        2606:50c0:8002::153
+#        2606:50c0:8003::153
+#    - www subdomain CNAME record:
+#        www -> YOUR-USERNAME.github.io
