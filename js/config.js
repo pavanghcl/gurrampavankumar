@@ -16,7 +16,7 @@ window.SITE_CONFIG = {
   // Optional portrait image path:
   // 1. Copy your portrait (e.g., 4:5 vertical, 800x1000px+) to assets/images/profile.jpg
   // 2. Change null below to "assets/images/profile.jpg"
-  photoUrl: null,
+  photoUrl: "assets/images/profile.png",
 
   // Public contact & social links
   links: {
