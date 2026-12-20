@@ -25,7 +25,7 @@ window.SITE_CONFIG = {
     instagramHandle: "@gurrampavankumargoud_official",
 
     // Replace with your exact Facebook profile or public page URL before going live
-    facebook: "https://www.facebook.com/search/top?q=Gurram+Pavan+Kumar+Goud",
+    facebook: "https://www.facebook.com/duggusrp",
     facebookLabel: "Gurram Pavan Kumar Goud",
 
     // WhatsApp number in international format with NO '+' or spaces (e.g., India: 91XXXXXXXXXX)
