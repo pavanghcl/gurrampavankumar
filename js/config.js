@@ -30,8 +30,8 @@ window.SITE_CONFIG = {
 
     // WhatsApp number in international format with NO '+' or spaces (e.g., India: 91XXXXXXXXXX)
     // Confirm this is the public number you want displayed before pushing to a public repo.
-    whatsappNumber: "919182361954",
-    whatsappDisplay: "+91 91823 61954"
+    whatsappNumber: "919966368833",
+    whatsappDisplay: "+91 996636 8833"
   },
 
   // Default language: "en" or "te"
