@@ -35,162 +35,162 @@ originalTexts.forEach(e => {
 
 const values = [
 [
-"Transparency","à°ªà°¾à°°à°¦à°°à±à°¶à°•à°¤",
+"Transparency","పారదర్శకత",
 "Clear communication about ideas, actions and their current status.",
-"à°†à°²à±‹à°šà°¨à°²à±, à°šà°°à±à°¯à°²à± à°®à°°à°¿à°¯à± à°µà°¾à°Ÿà°¿ à°¸à±à°¥à°¿à°¤à°¿à°ªà±ˆ à°¸à±à°ªà°·à±à°Ÿà°®à±ˆà°¨ à°¸à°®à°¾à°šà°¾à°°à°‚."
+"ఆలోచనలు, చర్యలు మరియు వాటి స్థితిపై స్పష్టమైన సమాచారం."
 ],
 [
-"Systems Thinking","à°µà±à°¯à°µà°¸à±à°¥à°¾à°—à°¤ à°†à°²à±‹à°šà°¨",
+"Systems Thinking","వ్యవస్థాగత ఆలోచన",
 "Understanding root causes before recommending practical solutions.",
-"à°†à°šà°°à°£à°¾à°¤à±à°®à°• à°ªà°°à°¿à°·à±à°•à°¾à°°à°¾à°² à°•à±‹à°¸à°‚ à°¸à°®à°¸à±à°¯à°² à°®à±‚à°² à°•à°¾à°°à°£à°¾à°²à°¨à± à°…à°°à±à°¥à°‚ à°šà±‡à°¸à±à°•à±‹à°µà°¡à°‚."
+"ఆచరణాత్మక పరిష్కారాల కోసం సమస్యల మూల కారణాలను అర్థం చేసుకోవడం."
 ],
 [
-"Community Participation","à°ªà±à°°à°œà°² à°­à°¾à°—à°¸à±à°µà°¾à°®à±à°¯à°‚",
+"Community Participation","ప్రజల భాగస్వామ్యం",
 "Listening to local perspectives and encouraging constructive discussion.",
-"à°¸à±à°¥à°¾à°¨à°¿à°• à°…à°­à°¿à°ªà±à°°à°¾à°¯à°¾à°²à°¨à± à°µà°¿à°¨à°¿ à°¨à°¿à°°à±à°®à°¾à°£à°¾à°¤à±à°®à°• à°šà°°à±à°šà°²à°¨à± à°ªà±à°°à±‹à°¤à±à°¸à°¹à°¿à°‚à°šà°¡à°‚."
+"స్థానిక అభిప్రాయాలను విని నిర్మాణాత్మక చర్చలను ప్రోత్సహించడం."
 ],
 [
-"Responsible Innovation","à°¬à°¾à°§à±à°¯à°¤à°¾à°¯à±à°¤à°®à±ˆà°¨ à°†à°µà°¿à°·à±à°•à°°à°£",
+"Responsible Innovation","బాధ్యతాయుతమైన ఆవిష్కరణ",
 "Exploring technology that respects privacy and human judgement.",
-"à°—à±‹à°ªà±à°¯à°¤ à°®à°°à°¿à°¯à± à°®à°¾à°¨à°µ à°¨à°¿à°°à±à°£à°¯à°¾à°²à°•à± à°ªà±à°°à°¾à°§à°¾à°¨à±à°¯à°®à°¿à°šà±à°šà±‡ à°¸à°¾à°‚à°•à±‡à°¤à°¿à°•à°¤."
+"గోప్యత మరియు మానవ నిర్ణయాలకు ప్రాధాన్యమిచ్చే సాంకేతికత."
 ]
 ];
 
 const career = [
 [
-"Enterprise Systems","à°Žà°‚à°Ÿà°°à±â€Œà°ªà±à°°à±ˆà°œà± à°¸à°¿à°¸à±à°Ÿà°®à±à°¸à±",
+"Enterprise Systems","ఎంటర్‌ప్రైజ్ సిస్టమ్స్",
 "Professional experience with AIX, Linux, Windows and enterprise infrastructure operations.",
-"AIX, Linux, Windows à°®à°°à°¿à°¯à± à°®à±Œà°²à°¿à°• à°¸à°¦à±à°ªà°¾à°¯à°¾à°² à°¨à°¿à°°à±à°µà°¹à°£à°²à±‹ à°…à°¨à±à°­à°µà°‚."
+"AIX, Linux, Windows మరియు మౌలిక సదుపాయాల నిర్వహణలో అనుభవం."
 ],
 [
-"Cloud, Reliability & Automation","à°•à±à°²à±Œà°¡à± à°®à°°à°¿à°¯à± à°†à°Ÿà±‹à°®à±‡à°·à°¨à±",
+"Cloud, Reliability & Automation","క్లౌడ్ మరియు ఆటోమేషన్",
 "Experience across cloud infrastructure, reliability engineering, automation and AIOps.",
-"à°•à±à°²à±Œà°¡à±, à°µà°¿à°¶à±à°µà°¸à°¨à±€à°¯à°¤ à°‡à°‚à°œà°¨à±€à°°à°¿à°‚à°—à±, à°†à°Ÿà±‹à°®à±‡à°·à°¨à± à°®à°°à°¿à°¯à± AIOpsà°²à±‹ à°…à°¨à±à°­à°µà°‚."
+"క్లౌడ్, విశ్వసనీయత ఇంజనీరింగ్, ఆటోమేషన్ మరియు AIOpsలో అనుభవం."
 ],
 [
-"AI & Digital Transformation","à°•à±ƒà°¤à±à°°à°¿à°® à°®à±‡à°§à°¸à±à°¸à± à°®à°°à°¿à°¯à± à°¡à°¿à°œà°¿à°Ÿà°²à± à°®à°¾à°°à±à°ªà±",
+"AI & Digital Transformation","కృత్రిమ మేధస్సు మరియు డిజిటల్ మార్పు",
 "An interest in the responsible application of AI and technology-driven governance.",
-"à°¬à°¾à°§à±à°¯à°¤à°¾à°¯à±à°¤à°®à±ˆà°¨ AI à°µà°¿à°¨à°¿à°¯à±‹à°—à°‚ à°®à°°à°¿à°¯à± à°¸à°¾à°‚à°•à±‡à°¤à°¿à°• à°†à°§à°¾à°°à°¿à°¤ à°ªà°¾à°²à°¨à°ªà±ˆ à°†à°¸à°•à±à°¤à°¿."
+"బాధ్యతాయుతమైన AI వినియోగం మరియు సాంకేతిక ఆధారిత పాలనపై ఆసక్తి."
 ]
 ];
 
 const expertise = [
-["AIX & Linux","AIX à°®à°°à°¿à°¯à± Linux",
-"Enterprise operating systems.","à°Žà°‚à°Ÿà°°à±â€Œà°ªà±à°°à±ˆà°œà± à°†à°ªà°°à±‡à°Ÿà°¿à°‚à°—à± à°¸à°¿à°¸à±à°Ÿà°®à±à°¸à±."],
+["AIX & Linux","AIX మరియు Linux",
+"Enterprise operating systems.","ఎంటర్‌ప్రైజ్ ఆపరేటింగ్ సిస్టమ్స్."],
 
 ["Windows","Windows",
-"Enterprise infrastructure operations.","à°®à±Œà°²à°¿à°• à°¸à°¦à±à°ªà°¾à°¯à°¾à°² à°¨à°¿à°°à±à°µà°¹à°£."],
+"Enterprise infrastructure operations.","మౌలిక సదుపాయాల నిర్వహణ."],
 
-["Cloud Infrastructure","à°•à±à°²à±Œà°¡à± à°®à±Œà°²à°¿à°• à°¸à°¦à±à°ªà°¾à°¯à°¾à°²à±",
-"Cloud technology and operations.","à°•à±à°²à±Œà°¡à± à°¸à°¾à°‚à°•à±‡à°¤à°¿à°•à°¤ à°®à°°à°¿à°¯à± à°¨à°¿à°°à±à°µà°¹à°£."],
+["Cloud Infrastructure","క్లౌడ్ మౌలిక సదుపాయాలు",
+"Cloud technology and operations.","క్లౌడ్ సాంకేతికత మరియు నిర్వహణ."],
 
-["Site Reliability Engineering","à°¸à±ˆà°Ÿà± à°°à°¿à°²à°¯à°¬à°¿à°²à°¿à°Ÿà±€ à°‡à°‚à°œà°¨à±€à°°à°¿à°‚à°—à±",
-"Service reliability and availability.","à°¸à±‡à°µà°² à°µà°¿à°¶à±à°µà°¸à°¨à±€à°¯à°¤ à°®à°°à°¿à°¯à± à°²à°­à±à°¯à°¤."],
+["Site Reliability Engineering","సైట్ రిలయబిలిటీ ఇంజనీరింగ్",
+"Service reliability and availability.","సేవల విశ్వసనీయత మరియు లభ్యత."],
 
-["Automation","à°†à°Ÿà±‹à°®à±‡à°·à°¨à±",
-"Reducing repetitive operational work.","à°ªà±à°¨à°°à°¾à°µà±ƒà°¤ à°ªà°¨à±à°²à°¨à± à°¤à°—à±à°—à°¿à°‚à°šà°¡à°‚."],
+["Automation","ఆటోమేషన్",
+"Reducing repetitive operational work.","పునరావృత పనులను తగ్గించడం."],
 
 ["AIOps","AIOps",
-"Intelligent IT operations and monitoring.","à°¤à±†à°²à°¿à°µà±ˆà°¨ à°à°Ÿà±€ à°¨à°¿à°°à±à°µà°¹à°£ à°®à°°à°¿à°¯à± à°ªà°°à±à°¯à°µà±‡à°•à±à°·à°£."]
+"Intelligent IT operations and monitoring.","తెలివైన ఐటీ నిర్వహణ మరియు పర్యవేక్షణ."]
 ];
 
 const priorities = [
 [
-"Village Development","à°—à±à°°à°¾à°®à±€à°£ à°…à°­à°¿à°µà±ƒà°¦à±à°§à°¿",
+"Village Development","గ్రామీణ అభివృద్ధి",
 "Explore local plans for drinking water, drainage, roads and shared spaces.",
-"à°¤à°¾à°—à±à°¨à±€à°°à±, à°¡à±à°°à±ˆà°¨à±‡à°œà±€, à°°à°¹à°¦à°¾à°°à±à°²à± à°®à°°à°¿à°¯à± à°ªà±à°°à°œà°¾ à°¸à±à°¥à°²à°¾à°² à°…à°­à°¿à°µà±ƒà°¦à±à°§à°¿à°•à°¿ à°ªà±à°°à°£à°¾à°³à°¿à°•à°²à±."
+"తాగునీరు, డ్రైనేజీ, రహదారులు మరియు ప్రజా స్థలాల అభివృద్ధికి ప్రణాళికలు."
 ],
 [
-"Municipal Infrastructure","à°®à±à°¨à±à°¸à°¿à°ªà°²à± à°®à±Œà°²à°¿à°• à°¸à°¦à±à°ªà°¾à°¯à°¾à°²à±",
+"Municipal Infrastructure","మున్సిపల్ మౌలిక సదుపాయాలు",
 "Encourage systematic documentation of road, drainage and streetlight needs.",
-"à°°à±‹à°¡à±à°²à±, à°¡à±à°°à±ˆà°¨à±‡à°œà±€ à°®à°°à°¿à°¯à± à°µà±€à°§à°¿ à°¦à±€à°ªà°¾à°² à°…à°µà°¸à°°à°¾à°²à°¨à± à°•à±à°°à°®à°¬à°¦à±à°§à°‚à°—à°¾ à°¨à°®à±‹à°¦à± à°šà±‡à°¯à°¡à°‚."
+"రోడ్లు, డ్రైనేజీ మరియు వీధి దీపాల అవసరాలను క్రమబద్ధంగా నమోదు చేయడం."
 ],
 [
-"Education","à°µà°¿à°¦à±à°¯",
+"Education","విద్య",
 "Explore digital learning, career guidance and better facilities for government schools.",
-"à°ªà±à°°à°­à±à°¤à±à°µ à°ªà°¾à° à°¶à°¾à°²à°²à±à°²à±‹ à°¡à°¿à°œà°¿à°Ÿà°²à± à°µà°¿à°¦à±à°¯, à°•à±†à°°à±€à°°à± à°®à°¾à°°à±à°—à°¦à°°à±à°¶à°¨à°‚ à°®à°°à°¿à°¯à± à°®à±†à°°à±à°—à±ˆà°¨ à°¸à°¦à±à°ªà°¾à°¯à°¾à°²à±."
+"ప్రభుత్వ పాఠశాలల్లో డిజిటల్ విద్య, కెరీర్ మార్గదర్శనం మరియు మెరుగైన సదుపాయాలు."
 ],
 [
-"Healthcare","à°µà±ˆà°¦à±à°¯à°‚",
+"Healthcare","వైద్యం",
 "Promote awareness of accessible healthcare and reliable health information.",
-"à°…à°‚à°¦à±à°¬à°¾à°Ÿà±à°²à±‹ à°‰à°¨à±à°¨ à°µà±ˆà°¦à±à°¯ à°¸à±‡à°µà°²à± à°®à°°à°¿à°¯à± à°µà°¿à°¶à±à°µà°¸à°¨à±€à°¯ à°†à°°à±‹à°—à±à°¯ à°¸à°®à°¾à°šà°¾à°°à°‚à°ªà±ˆ à°…à°µà°—à°¾à°¹à°¨."
+"అందుబాటులో ఉన్న వైద్య సేవలు మరియు విశ్వసనీయ ఆరోగ్య సమాచారంపై అవగాహన."
 ],
 [
-"Youth Empowerment","à°¯à±à°µà°¤ à°¸à°¾à°§à°¿à°•à°¾à°°à°¤",
+"Youth Empowerment","యువత సాధికారత",
 "Consider mentorship, digital literacy and employment-readiness programmes.",
-"à°®à°¾à°°à±à°—à°¦à°°à±à°¶à°¨à°‚, à°¡à°¿à°œà°¿à°Ÿà°²à± à°…à°•à±à°·à°°à°¾à°¸à±à°¯à°¤ à°®à°°à°¿à°¯à± à°‰à°ªà°¾à°§à°¿ à°¨à±ˆà°ªà±à°£à±à°¯à°¾à°² à°…à°­à°¿à°µà±ƒà°¦à±à°§à°¿."
+"మార్గదర్శనం, డిజిటల్ అక్షరాస్యత మరియు ఉపాధి నైపుణ్యాల అభివృద్ధి."
 ],
 [
-"Farmers' Welfare","à°°à±ˆà°¤à±à°² à°¸à°‚à°•à±à°·à±‡à°®à°‚",
+"Farmers' Welfare","రైతుల సంక్షేమం",
 "Explore access to trusted agricultural information and official support resources.",
-"à°µà°¿à°¶à±à°µà°¸à°¨à±€à°¯ à°µà±à°¯à°µà°¸à°¾à°¯ à°¸à°®à°¾à°šà°¾à°°à°‚ à°®à°°à°¿à°¯à± à°…à°§à°¿à°•à°¾à°°à°¿à°• à°¸à°¹à°¾à°¯ à°µà°¨à°°à±à°²à°ªà±ˆ à°…à°µà°—à°¾à°¹à°¨."
+"విశ్వసనీయ వ్యవసాయ సమాచారం మరియు అధికారిక సహాయ వనరులపై అవగాహన."
 ],
 [
-"Public Health & Sanitation","à°ªà±à°°à°œà°¾à°°à±‹à°—à±à°¯à°‚ à°®à°°à°¿à°¯à± à°ªà°¾à°°à°¿à°¶à±à°§à±à°¯à°‚",
+"Public Health & Sanitation","ప్రజారోగ్యం మరియు పారిశుధ్యం",
 "Encourage waste segregation, cleaner public spaces and sanitation awareness.",
-"à°µà±à°¯à°°à±à°¥à°¾à°² à°µà±‡à°°à± à°šà±‡à°¯à°¡à°‚, à°ªà°°à°¿à°¶à±à°­à±à°°à°¤ à°®à°°à°¿à°¯à± à°ªà°¾à°°à°¿à°¶à±à°§à±à°¯à°‚à°ªà±ˆ à°…à°µà°—à°¾à°¹à°¨."
+"వ్యర్థాల వేరు చేయడం, పరిశుభ్రత మరియు పారిశుధ్యంపై అవగాహన."
 ],
 [
-"Cultural Heritage","à°¸à°¾à°‚à°¸à±à°•à±ƒà°¤à°¿à°• à°µà°¾à°°à°¸à°¤à±à°µà°‚",
+"Cultural Heritage","సాంస్కృతిక వారసత్వం",
 "Encourage documentation and appreciation of Telangana's history and traditions.",
-"à°¤à±†à°²à°‚à°—à°¾à°£ à°šà°°à°¿à°¤à±à°° à°®à°°à°¿à°¯à± à°¸à°‚à°ªà±à°°à°¦à°¾à°¯à°¾à°² à°ªà°°à°¿à°°à°•à±à°·à°£à°•à± à°ªà±à°°à±‹à°¤à±à°¸à°¾à°¹à°‚."
+"తెలంగాణ చరిత్ర మరియు సంప్రదాయాల పరిరక్షణకు ప్రోత్సాహం."
 ],
 [
-"Digital Governance","à°¡à°¿à°œà°¿à°Ÿà°²à± à°ªà°¾à°²à°¨",
+"Digital Governance","డిజిటల్ పాలన",
 "Explore simpler access to public information and transparent service tracking.",
-"à°ªà±à°°à°œà°¾ à°¸à°®à°¾à°šà°¾à°°à°‚ à°¸à±à°²à°­à°‚à°—à°¾ à°ªà±Šà°‚à°¦à°¡à°‚ à°®à°°à°¿à°¯à± à°¸à±‡à°µà°² à°ªà±à°°à±‹à°—à°¤à°¿à°¨à°¿ à°ªà°¾à°°à°¦à°°à±à°¶à°•à°‚à°—à°¾ à°¤à±†à°²à±à°¸à±à°•à±‹à°µà°¡à°‚."
+"ప్రజా సమాచారం సులభంగా పొందడం మరియు సేవల పురోగతిని పారదర్శకంగా తెలుసుకోవడం."
 ]
 ];
 
 const ai = [
 [
-"AI-Assisted Grievance Management","AI à°†à°§à°¾à°°à°¿à°¤ à°«à°¿à°°à±à°¯à°¾à°¦à±à°² à°¨à°¿à°°à±à°µà°¹à°£",
+"AI-Assisted Grievance Management","AI ఆధారిత ఫిర్యాదుల నిర్వహణ",
 "AI could help classify concerns, while responsible people review decisions.",
-"à°«à°¿à°°à±à°¯à°¾à°¦à±à°² à°µà°°à±à°—à±€à°•à°°à°£à°•à± AI à°¸à°¹à°¾à°¯à°‚ à°šà±‡à°¯à°µà°šà±à°šà±. à°¨à°¿à°°à±à°£à°¯à°¾à°²à°¨à± à°®à°¨à±à°·à±à°²à±‡ à°¸à°®à±€à°•à±à°·à°¿à°‚à°šà°¾à°²à°¿."
+"ఫిర్యాదుల వర్గీకరణకు AI సహాయం చేయవచ్చు. నిర్ణయాలను మనుషులే సమీక్షించాలి."
 ],
 [
-"Public Service Monitoring","à°ªà±à°°à°œà°¾ à°¸à±‡à°µà°² à°ªà°°à±à°¯à°µà±‡à°•à±à°·à°£",
+"Public Service Monitoring","ప్రజా సేవల పర్యవేక్షణ",
 "Explore accessible dashboards for service requests and progress updates.",
-"à°ªà±à°°à°œà°¾ à°¸à±‡à°µà°² à°…à°­à±à°¯à°°à±à°¥à°¨à°²à± à°®à°°à°¿à°¯à± à°ªà±à°°à±‹à°—à°¤à°¿ à°µà°¿à°µà°°à°¾à°²à°•à± à°¡à±à°¯à°¾à°·à±â€Œà°¬à±‹à°°à±à°¡à±à°²à±."
+"ప్రజా సేవల అభ్యర్థనలు మరియు పురోగతి వివరాలకు డ్యాష్‌బోర్డులు."
 ],
 [
-"Transparent Project Tracking","à°ªà°¾à°°à°¦à°°à±à°¶à°• à°ªà±à°°à°¾à°œà±†à°•à±à°Ÿà± à°ªà°°à±à°¯à°µà±‡à°•à±à°·à°£",
+"Transparent Project Tracking","పారదర్శక ప్రాజెక్టు పర్యవేక్షణ",
 "Consider publishing approved milestones and progress information.",
-"à°†à°®à±‹à°¦à°¿à°‚à°šà°¿à°¨ à°ªà±à°°à°¾à°œà±†à°•à±à°Ÿà±à°² à°ªà±à°°à±‹à°—à°¤à°¿ à°µà°¿à°µà°°à°¾à°²à°¨à± à°ªà±à°°à°œà°²à°•à± à°…à°‚à°¦à°¿à°‚à°šà°¡à°‚."
+"ఆమోదించిన ప్రాజెక్టుల పురోగతి వివరాలను ప్రజలకు అందించడం."
 ],
 [
-"Smart Sanitation","à°¸à±à°®à°¾à°°à±à°Ÿà± à°ªà°¾à°°à°¿à°¶à±à°§à±à°¯à°‚",
+"Smart Sanitation","స్మార్ట్ పారిశుధ్యం",
 "Explore data-informed waste collection schedules and service feedback.",
-"à°¸à°®à°¾à°šà°¾à°° à°†à°§à°¾à°°à°¿à°¤ à°šà±†à°¤à±à°¤ à°¸à±‡à°•à°°à°£ à°ªà±à°°à°£à°¾à°³à°¿à°•à°²à± à°®à°°à°¿à°¯à± à°ªà±à°°à°œà°² à°…à°­à°¿à°ªà±à°°à°¾à°¯à°¾à°²à±."
+"సమాచార ఆధారిత చెత్త సేకరణ ప్రణాళికలు మరియు ప్రజల అభిప్రాయాలు."
 ],
 [
-"Data-Driven Infrastructure","à°¸à°®à°¾à°šà°¾à°° à°†à°§à°¾à°°à°¿à°¤ à°®à±Œà°²à°¿à°• à°¸à°¦à±à°ªà°¾à°¯à°¾à°²à±",
+"Data-Driven Infrastructure","సమాచార ఆధారిత మౌలిక సదుపాయాలు",
 "Use aggregated information to help identify recurring local infrastructure needs.",
-"à°¸à±à°¥à°¾à°¨à°¿à°• à°®à±Œà°²à°¿à°• à°¸à°¦à±à°ªà°¾à°¯à°¾à°² à°…à°µà°¸à°°à°¾à°²à°¨à± à°—à±à°°à±à°¤à°¿à°‚à°šà°¡à°¾à°¨à°¿à°•à°¿ à°¸à°®à°—à±à°° à°¸à°®à°¾à°šà°¾à°°à°‚."
+"స్థానిక మౌలిక సదుపాయాల అవసరాలను గుర్తించడానికి సమగ్ర సమాచారం."
 ],
 [
-"Digital Skills for Youth","à°¯à±à°µà°¤à°•à± à°¡à°¿à°œà°¿à°Ÿà°²à± à°¨à±ˆà°ªà±à°£à±à°¯à°¾à°²à±",
+"Digital Skills for Youth","యువతకు డిజిటల్ నైపుణ్యాలు",
 "Encourage practical education in technology, AI and digital responsibility.",
-"à°¸à°¾à°‚à°•à±‡à°¤à°¿à°•à°¤, AI à°®à°°à°¿à°¯à± à°¡à°¿à°œà°¿à°Ÿà°²à± à°¬à°¾à°§à±à°¯à°¤à°ªà±ˆ à°†à°šà°°à°£à°¾à°¤à±à°®à°• à°¶à°¿à°•à±à°·à°£."
+"సాంకేతికత, AI మరియు డిజిటల్ బాధ్యతపై ఆచరణాత్మక శిక్షణ."
 ]
 ];
 
 const historyData = [
-["1956","Formation of Andhra Pradesh","à°†à°‚à°§à±à°°à°ªà±à°°à°¦à±‡à°¶à± à°°à°¾à°·à±à°Ÿà±à°° à°à°°à±à°ªà°¾à°Ÿà±"],
-["1969","Jai Telangana movement","à°œà±ˆ à°¤à±†à°²à°‚à°—à°¾à°£ à°‰à°¦à±à°¯à°®à°‚"],
-["2001","Renewed phase of statehood movement","à°¤à±†à°²à°‚à°—à°¾à°£ à°‰à°¦à±à°¯à°®à°‚à°²à±‹ à°•à±Šà°¤à±à°¤ à°¦à°¶"],
-["2009","Major mobilisation for statehood","à°°à°¾à°·à±à°Ÿà±à°° à°¸à°¾à°§à°¨ à°•à±‹à°¸à°‚ à°µà°¿à°¸à±à°¤à±ƒà°¤ à°‰à°¦à±à°¯à°®à°‚"],
-["02.06.2014","Formation of Telangana State","à°¤à±†à°²à°‚à°—à°¾à°£ à°°à°¾à°·à±à°Ÿà±à°° à°†à°µà°¿à°°à±à°­à°¾à°µà°‚"]
+["1956","Formation of Andhra Pradesh","ఆంధ్రప్రదేశ్ రాష్ట్ర ఏర్పాటు"],
+["1969","Jai Telangana movement","జై తెలంగాణ ఉద్యమం"],
+["2001","Renewed phase of statehood movement","తెలంగాణ ఉద్యమంలో కొత్త దశ"],
+["2009","Major mobilisation for statehood","రాష్ట్ర సాధన కోసం విస్తృత ఉద్యమం"],
+["02.06.2014","Formation of Telangana State","తెలంగాణ రాష్ట్ర ఆవిర్భావం"]
 ];
 
 const statuses = {
-    "proposed":["Proposed","à°ªà±à°°à°¤à°¿à°ªà°¾à°¦à°¿à°‚à°šà°¬à°¡à°¿à°¨à°µà°¿"],
-    "under-discussion":["Under Discussion","à°šà°°à±à°šà°²à±‹ à°‰à°¨à±à°¨à°µà°¿"],
-    "representation-submitted":["Representation Submitted","à°µà°¿à°¨à°¤à°¿à°ªà°¤à±à°°à°‚ à°¸à°®à°°à±à°ªà°¿à°‚à°šà°¿à°¨à°µà°¿"],
-    "in-progress":["In Progress","à°ªà±à°°à±‹à°—à°¤à°¿à°²à±‹ à°‰à°¨à±à°¨à°µà°¿"],
-    "completed":["Completed","à°ªà±‚à°°à±à°¤à°¯à°¿à°¨à°µà°¿"],
-    "on-hold":["On Hold","à°¤à°¾à°¤à±à°•à°¾à°²à°¿à°•à°‚à°—à°¾ à°¨à°¿à°²à°¿à°ªà°¿à°¨à°µà°¿"],
-    "closed":["Closed","à°®à±à°—à°¿à°¸à°¿à°¨à°µà°¿"]
+    "proposed":["Proposed","ప్రతిపాదించబడినవి"],
+    "under-discussion":["Under Discussion","చర్చలో ఉన్నవి"],
+    "representation-submitted":["Representation Submitted","వినతిపత్రం సమర్పించినవి"],
+    "in-progress":["In Progress","పురోగతిలో ఉన్నవి"],
+    "completed":["Completed","పూర్తయినవి"],
+    "on-hold":["On Hold","తాత్కాలికంగా నిలిపినవి"],
+    "closed":["Closed","ముగిసినవి"]
 };
 
 function publicRecords(records) {
@@ -223,7 +223,7 @@ function cardGrid(id,items,proposal=false,timeline=false) {
 
         if (proposal) {
             card.append(create("span",
-                t("Proposed idea","à°ªà±à°°à°¤à°¿à°ªà°¾à°¦à°¿à°¤ à°†à°²à±‹à°šà°¨"),"badge"));
+                t("Proposed idea","ప్రతిపాదిత ఆలోచన"),"badge"));
         }
 
         card.append(create("p",t(item[2],item[3])));
@@ -281,26 +281,26 @@ function renderDashboard() {
     counts.forEach(([status]) => {
         metric(t(...statuses[status]),
             records.length ?
-            records.filter(r => r.status === status).length : "â€”");
+            records.filter(r => r.status === status).length : "—");
     });
 
-    metric(t("Documented Public Issues","à°¨à°®à±‹à°¦à±ˆà°¨ à°ªà±à°°à°œà°¾ à°¸à°®à°¸à±à°¯à°²à±"),
-           issues.length || "â€”");
+    metric(t("Documented Public Issues","నమోదైన ప్రజా సమస్యలు"),
+           issues.length || "—");
 
-    metric(t("Community Meetings","à°ªà±à°°à°œà°¾ à°¸à°®à°¾à°µà±‡à°¶à°¾à°²à±"),
-           meetings.length || "â€”");
+    metric(t("Community Meetings","ప్రజా సమావేశాలు"),
+           meetings.length || "—");
 
     $("dashboardDate").textContent = R.lastUpdated ?
-        t("Last updated: ","à°šà°¿à°µà°°à°¿ à°¨à°µà±€à°•à°°à°£: ")+R.lastUpdated :
+        t("Last updated: ","చివరి నవీకరణ: ")+R.lastUpdated :
         t("No reporting date published yet. A dash means no published data.",
-          "à°¨à°µà±€à°•à°°à°£ à°¤à±‡à°¦à±€ à°‡à°‚à°•à°¾ à°ªà±à°°à°šà±à°°à°¿à°‚à°šà°²à±‡à°¦à±. à°¡à°¾à°·à± à°…à°‚à°Ÿà±‡ à°ªà±à°°à°šà±à°°à°¿à°¤ à°¸à°®à°¾à°šà°¾à°°à°‚ à°²à±‡à°¦à±.");
+          "నవీకరణ తేదీ ఇంకా ప్రచురించలేదు. డాష్ అంటే ప్రచురిత సమాచారం లేదు.");
 
     const select = $("status");
     const previous = select.value;
 
     select.replaceChildren();
 
-    select.add(new Option(t("All statuses","à°…à°¨à±à°¨à°¿ à°¸à±à°¥à°¿à°¤à±à°²à±"),""));
+    select.add(new Option(t("All statuses","అన్ని స్థితులు"),""));
 
     Object.entries(statuses).forEach(([key,label]) => {
         select.add(new Option(t(...label),key));
@@ -309,7 +309,7 @@ function renderDashboard() {
     select.value = previous;
 
     $("search").placeholder =
-        t("Search initiatives","à°•à°¾à°°à±à°¯à°•à±à°°à°®à°¾à°²à°¨à± à°µà±†à°¤à°•à°‚à°¡à°¿");
+        t("Search initiatives","కార్యక్రమాలను వెతకండి");
 
     function display() {
         const root = $("initiativeList");
@@ -334,10 +334,10 @@ function renderDashboard() {
             card.append(create("span",t(...statuses[r.status]),"badge"));
 
             const fields = [
-                ["location","Location","à°ªà±à°°à°¾à°‚à°¤à°‚"],
-                ["problem","Problem","à°¸à°®à°¸à±à°¯"],
-                ["solution","Proposed solution","à°ªà±à°°à°¤à°¿à°ªà°¾à°¦à°¿à°¤ à°ªà°°à°¿à°·à±à°•à°¾à°°à°‚"],
-                ["role","My role","à°¨à°¾ à°ªà°¾à°¤à±à°°"]
+                ["location","Location","ప్రాంతం"],
+                ["problem","Problem","సమస్య"],
+                ["solution","Proposed solution","ప్రతిపాదిత పరిష్కారం"],
+                ["role","My role","నా పాత్ర"]
             ];
 
             fields.forEach(([key,en,te]) => {
@@ -351,7 +351,7 @@ function renderDashboard() {
 
             if (Array.isArray(actions) && actions.length) {
                 card.append(create("strong",
-                    t("Actions taken","à°¤à±€à°¸à±à°•à±à°¨à±à°¨ à°šà°°à±à°¯à°²à±")));
+                    t("Actions taken","తీసుకున్న చర్యలు")));
 
                 const list = create("ul");
 
@@ -372,7 +372,7 @@ function renderDashboard() {
                     ) {
                         const a = create("a",
                             field(e,"caption") ||
-                            t("Supporting document","à°†à°§à°¾à°° à°ªà°¤à±à°°à°‚"),
+                            t("Supporting document","ఆధార పత్రం"),
                             "contact-link");
 
                         a.href = e.url;
@@ -392,8 +392,8 @@ function renderDashboard() {
                 "No matching initiatives." :
                 "Verified initiative records will appear here when published.",
                 records.length ?
-                "à°¸à°°à°¿à°ªà±‹à°²à±‡ à°•à°¾à°°à±à°¯à°•à±à°°à°®à°¾à°²à± à°²à±‡à°µà±." :
-                "à°¨à°¿à°°à±à°§à°¾à°°à°¿à°‚à°šà°¿à°¨ à°•à°¾à°°à±à°¯à°•à±à°°à°®à°¾à°² à°µà°¿à°µà°°à°¾à°²à± à°ªà±à°°à°šà±à°°à°¿à°‚à°šà°¿à°¨à°ªà±à°ªà±à°¡à± à°‡à°•à±à°•à°¡ à°•à°¨à°¿à°ªà°¿à°¸à±à°¤à°¾à°¯à°¿.");
+                "సరిపోలే కార్యక్రమాలు లేవు." :
+                "నిర్ధారించిన కార్యక్రమాల వివరాలు ప్రచురించినప్పుడు ఇక్కడ కనిపిస్తాయి.");
         }
     }
 
@@ -427,7 +427,7 @@ function renderPosts(id,records,en,te) {
         if (Array.isArray(body) && body.length) {
             const details = create("details");
             details.append(create("summary",
-                t("Read more","à°®à°°à°¿à°‚à°¤ à°šà°¦à°µà°‚à°¡à°¿")));
+                t("Read more","మరింత చదవండి")));
 
             body.forEach(p => details.append(create("p",p)));
             card.append(details);
@@ -480,8 +480,8 @@ function stopHistory(complete=false) {
         e.classList.remove("active"));
 
     $("playHistory").textContent = t(
-        "â–¶ Play Timeline â€” 10 Seconds",
-        "à°šà°°à°¿à°¤à±à°°à°¨à± à°šà±‚à°¡à°‚à°¡à°¿ â€” 10 à°¸à±†à°•à°¨à±à°²à±"
+        "▶ Play Timeline — 10 Seconds",
+        "చరిత్రను చూడండి — 10 సెకన్లు"
     );
 }
 
@@ -506,7 +506,7 @@ $("playHistory").addEventListener("click",() => {
     }
 
     playing = true;
-    $("playHistory").textContent = t("â–  Stop","à°†à°ªà°‚à°¡à°¿");
+    $("playHistory").textContent = t("■ Stop","ఆపండి");
 
     const start = performance.now();
     const cards = Array.from($("history").children);
@@ -535,14 +535,14 @@ function render() {
 
     document.title = t(
         "Gurram Pavan Kumar Goud | Software Engineer & Community Development",
-        "à°—à±à°°à±à°°à°‚ à°ªà°µà°¨à± à°•à±à°®à°¾à°°à± à°—à±Œà°¡à± | à°¸à°¾à°«à±à°Ÿà±â€Œà°µà±‡à°°à± à°‡à°‚à°œà°¨à±€à°°à± à°®à°°à°¿à°¯à± à°¸à°¾à°®à°¾à°œà°¿à°• à°…à°­à°¿à°µà±ƒà°¦à±à°§à°¿"
+        "గుర్రం పవన్ కుమార్ గౌడ్ | సాఫ్ట్‌వేర్ ఇంజనీర్ మరియు సామాజిక అభివృద్ధి"
     );
 
     originalTexts.forEach(e => {
         e.textContent = t(e.dataset.en,e.dataset.te);
     });
 
-    $("language").textContent = lang === "en" ? "à°¤à±†à°²à±à°—à±" : "English";
+    $("language").textContent = lang === "en" ? "తెలుగు" : "English";
 
     $("language").setAttribute("aria-label",
         lang === "en" ? "Switch to Telugu" : "Switch to English");
@@ -557,11 +557,11 @@ function render() {
 
     renderPosts("activities",R.activities,
         "Community activities and approved updates will appear here.",
-        "à°•à°¾à°°à±à°¯à°•à±à°°à°®à°¾à°²à± à°®à°°à°¿à°¯à± à°¤à°¾à°œà°¾ à°¸à°®à°¾à°šà°¾à°°à°‚ à°‡à°•à±à°•à°¡ à°ªà±à°°à°šà±à°°à°¿à°‚à°šà°¬à°¡à°¤à°¾à°¯à°¿.");
+        "కార్యక్రమాలు మరియు తాజా సమాచారం ఇక్కడ ప్రచురించబడతాయి.");
 
     renderPosts("articlesGrid",R.articles,
         "Published articles and personal perspectives will appear here.",
-        "à°ªà±à°°à°šà±à°°à°¿à°‚à°šà°¿à°¨ à°µà±à°¯à°¾à°¸à°¾à°²à± à°®à°°à°¿à°¯à± à°†à°²à±‹à°šà°¨à°²à± à°‡à°•à±à°•à°¡ à°•à°¨à°¿à°ªà°¿à°¸à±à°¤à°¾à°¯à°¿.");
+        "ప్రచురించిన వ్యాసాలు మరియు ఆలోచనలు ఇక్కడ కనిపిస్తాయి.");
 
     renderGallery();
     renderHistory();
@@ -623,7 +623,7 @@ $("contactForm").addEventListener("submit",e => {
 
     if (!message) {
         $("message").setCustomValidity(
-            t("Please enter a message.","à°¦à°¯à°šà±‡à°¸à°¿ à°¸à°‚à°¦à±‡à°¶à°‚ à°¨à°®à±‹à°¦à± à°šà±‡à°¯à°‚à°¡à°¿."));
+            t("Please enter a message.","దయచేసి సందేశం నమోదు చేయండి."));
 
         $("message").reportValidity();
         return;
@@ -633,10 +633,10 @@ $("contactForm").addEventListener("submit",e => {
     const area = $("area").value.trim();
 
     const draft = [
-        t("Hello Pavan Kumar Goud,","à°¨à°®à°¸à±à°•à°¾à°°à°‚ à°ªà°µà°¨à± à°•à±à°®à°¾à°°à± à°—à±Œà°¡à± à°—à°¾à°°à±,"),
-        person ? t("Name: ","à°ªà±‡à°°à±: ")+person : "",
-        t("Subject: ","à°µà°¿à°·à°¯à°‚: ")+$("subject").value,
-        area ? t("Area: ","à°ªà±à°°à°¾à°‚à°¤à°‚: ")+area : "",
+        t("Hello Pavan Kumar Goud,","నమస్కారం పవన్ కుమార్ గౌడ్ గారు,"),
+        person ? t("Name: ","పేరు: ")+person : "",
+        t("Subject: ","విషయం: ")+$("subject").value,
+        area ? t("Area: ","ప్రాంతం: ")+area : "",
         message
     ].filter(Boolean).join("\n");
 

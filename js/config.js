@@ -1,17 +1,17 @@
 window.SITE_CONFIG = {
     nameEn: "Gurram Pavan Kumar Goud",
-    nameTe: "à°—à±à°°à±à°°à°‚ à°ªà°µà°¨à± à°•à±à°®à°¾à°°à± à°—à±Œà°¡à±",
+    nameTe: "గుర్రం పవన్ కుమార్ గౌడ్",
 
     shortMonogramEn: "GPKG",
-    shortMonogramTe: "à°ªà°µà°¨à±",
+    shortMonogramTe: "పవన్",
 
     designationEn: "Software Engineer",
-    designationTe: "à°¸à°¾à°«à±à°Ÿà±â€Œà°µà±‡à°°à± à°‡à°‚à°œà°¨à±€à°°à±",
+    designationTe: "సాఫ్ట్‌వేర్ ఇంజనీర్",
 
     itYears: 17,
 
     locationEn: "Shatrajpally, Vemulawada, Telangana",
-    locationTe: "à°¶à°¾à°¤à±à°°à°¾à°œà±â€Œà°ªà°²à±à°²à°¿, à°µà±‡à°®à±à°²à°µà°¾à°¡, à°¤à±†à°²à°‚à°—à°¾à°£",
+    locationTe: "శాత్రాజ్‌పల్లి, వేములవాడ, తెలంగాణ",
 
     photoUrl: "assets/images/profile.png",
 
@@ -25,7 +25,7 @@ window.SITE_CONFIG = {
     },
 
     websiteUrl:
-    "https://pavanghcl.github.io/gurrampavankumar-profile/",
+    "https://pavanghcl.github.io/gurrampavankumar/",
 
     defaultLang: "en"
 };
